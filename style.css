@@ -1,0 +1,35 @@
+body{
+    background-color:#f4f8fb;
+    text-align: center;
+    font-family: Arial, , sans-serif;
+    background-image:url("https://static.vecteezy.com/system/resources/previews/001/226/022/non_2x/background-blue-and-white-squares-vector.jpg");
+color:white;
+padding: 50px 20px;
+backgroumd-size:cover;
+background-position:center;
+}
+h1{
+    color: rgb(138, 103, 37);
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+p{  COLOR:BLACK;
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+footer{
+    background-color: #0bdf8a;
+    color:white;
+    text-align: center;
+    padding:10px 0;
+}
+button{
+    BACKGROUND-COLOR:RED;
+}
+h2{
+    color:rgb(137, 105, 55);
+}
+H3{
+    COLOR:rgba(229, 75, 15, 0.868);
+}
